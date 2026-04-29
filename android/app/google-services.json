@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "890389630592",
+    "project_id": "discover1-b8242",
+    "storage_bucket": "discover1-b8242.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:890389630592:android:406db656205cddb540e065",
+        "android_client_info": {
+          "package_name": "com.example.travel_planner_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvLOdcv4HhSA1hRrsRd1rUwRQafZluXMQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
