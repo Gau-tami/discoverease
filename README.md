@@ -6,7 +6,6 @@ A travel planning mobile application built using Flutter and Firebase.
 
 * Trip planning interface
 * Flight search (demo)
-* Hotel booking (demo)
 * Clean UI/UX design
 * Firebase integration
 
