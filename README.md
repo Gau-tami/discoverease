@@ -1,16 +1,32 @@
-# travel_planner_app
+# DiscoverEase 🌍
 
-A new Flutter project.
+A travel planning mobile application built using Flutter and Firebase.
 
-## Getting Started
+## 🚀 Features
 
-This project is a starting point for a Flutter application.
+* Trip planning interface
+* Flight search (demo)
+* Hotel booking (demo)
+* Clean UI/UX design
+* Firebase integration
 
-A few resources to get you started if this is your first Flutter project:
+## ⚠️ Note
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+This project uses dummy data for:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* Payments
+* Flight booking
+
+## 🛠 Tech Stack
+
+* Flutter
+* Firebase
+* Dart
+
+## 📱 Screenshots
+
+(Add screenshots here later)
+
+## 👨‍💻 Developer
+
+Gautami Poojari
