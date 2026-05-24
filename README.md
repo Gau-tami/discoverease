@@ -22,10 +22,6 @@ This project uses dummy data for:
 * Firebase
 * Dart
 
-## 📱 Screenshots
-
-(Add screenshots here later)
-
 ## 👨‍💻 Developer
 
 Gautami Poojari
